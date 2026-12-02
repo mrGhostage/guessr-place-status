@@ -1,7 +1,7 @@
 url: https://api.guessr.place/admin/healthz
 status: up
 code: 200
-responseTime: 702
-lastUpdated: 2026-12-01T11:23:06.255Z
+responseTime: 588
+lastUpdated: 2026-12-02T17:56:47.592Z
 startTime: 2025-11-17T15:24:29.530Z
 generator: Upptime <https://github.com/upptime/upptime>
